@@ -1,9 +1,9 @@
-import React from 'react'
+import Navbar from "@/components/Navbar"
 
 const App = () => {
   return (
-    <div>
-      <h1 className='text-lg text-blue-700 text-center'> Just For test </h1>
+    <div className='bg-gray-20'>
+      <Navbar />
     </div>
   )
 }

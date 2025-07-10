@@ -1,1 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@698&display=swap');
+
 @import "tailwindcss";
+
+/* Custom Color Classes */
+@layer utilities {
+  /*------ GRAY COLORS ----- */
+  .text-gray-20 { color: #F8F4EB; }
+  .bg-gray-20 { background-color: #F8F4EB; }
+  .border-gray-20 { border-color: #F8F4EB; }
+  
+  .text-gray-50 { color: #EFE6E6; }
+  .bg-gray-50 { background-color: #EFE6E6; }
+  .border-gray-50 { border-color: #EFE6E6; }
+  
+  .text-gray-100 { color: #DFCCCC; }
+  .bg-gray-100 { background-color: #DFCCCC; }
+  .border-gray-100 { border-color: #DFCCCC; }
+  
+  .text-gray-500 { color: #5E0000; }
+  .bg-gray-500 { background-color: #5E0000; }
+  .border-gray-500 { border-color: #5E0000; }
+  
+  /*----- PRIMARY COLORS ----- */
+  .text-primary-100 { color: #FFE1E0; }
+  .bg-primary-100 { background-color: #FFE1E0; }
+  .border-primary-100 { border-color: #FFE1E0; }
+  
+  .text-primary-300 { color: #FFA6A3; }
+  .bg-primary-300 { background-color: #FFA6A3; }
+  .border-primary-300 { border-color: #FFA6A3; }
+  
+  .text-primary-500 { color: #FF6B66; }
+  .bg-primary-500 { background-color: #FF6B66; }
+  .border-primary-500 { border-color: #FF6B66; }
+  
+  /*----- SECONDARY COLORS ------ */
+  .text-secondary-400 { color: #FFCD58; }
+  .bg-secondary-400 { background-color: #FFCD58; }
+  .border-secondary-400 { border-color: #FFCD58; }
+  
+  .text-secondary-500 { color: #FFC132; }
+  .bg-secondary-500 { background-color: #FFC132; }
+  .border-secondary-500 { border-color: #FFC132; }
+
+  /* ----- BACKGORUND IMAGES -----*/
+  .bg-gradient-yellowred {
+    background: linear-gradient(90deg, #FF616A 0%, #FFC837 100%);
+  }
+  
+  .bg-mobile-home {
+    background-image: url('/images/HomePageGraphic.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* ------ Content/Pseudo-element Images ----- */
+  .content-evolvetext::before {
+    content: url('/images/EvolveText.png');
+  }
+  
+  .content-abstractwaves::before {
+    content: url('/images/AbstractWaves.png');
+  }
+  
+  .content-sparkles::before {
+    content: url('/images/Sparkles.png');
+  }
+  
+  .content-circles::before {
+    content: url('/images/Circles.png');
+  }
+}
+
+/* ----- Font Family Classes ----- */
+@layer utilities {
+  .font-dmsans {
+    font-family: "DM Sans", sans-serif;
+  }
+  
+  .font-montserrat {
+    font-family: "Montserrat", sans-serif;
+  }
+}
+
+.app {
+  width: 100%;
+  height: 100%;
+  font-family: "DM Sans", sans-serif;
+  @apply text-[#5E0000];
+ 
+}
+
+/* ----- Responsive pages ------ */
+@layer utilities {
+    .container {
+      width: 100%;
+      height: 100%;
+      
+      @media (min-width: 640px) {
+        max-width: 640px;
+      }
+      @media (min-width: 768px) {
+        max-width: 768px;
+      }
+      @media (min-width: 1024px) {
+        max-width: 1024px;
+      }
+      @media (min-width: 1280px) {
+        max-width: 1280px;
+      }
+      @media (min-width: 1400px) {
+        max-width: 1400px;
+      }
+    }
+  }

@@ -7,9 +7,10 @@ type Props = {}
 
 const Navbar = (props: Props) => {
   return (
+
     <nav className="app">
   {/* --- WHOLE NAV --- */}
-  <div className="container fixed top-0 left-0 right-0 z-30 py-6">
+  <div className="fixed top-0 left-0 right-0 z-30 py-6">
     {/* --- INNER NAV ---*/}
     <div className="flex items-center justify-between mx-auto w-5/6 max-w-7xl">
       {/* --- LEFT SIDE --- */}

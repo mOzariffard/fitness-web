@@ -89,7 +89,7 @@
   height: 100%;
   font-family: "DM Sans", sans-serif;
   @apply text-[#5E0000];
- 
+  @apply bg-[#F8F4EB];
 }
 
 /* ----- Responsive pages ------ */
@@ -110,8 +110,6 @@
       @media (min-width: 1280px) {
         max-width: 1280px;
       }
-      @media (min-width: 1400px) {
-        max-width: 1400px;
-      }
+      
     }
   }

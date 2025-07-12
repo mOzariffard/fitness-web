@@ -3,6 +3,7 @@ import useMediaQuery from '@/hooks/useMediaQuery'
 import ActionButton from '@/shared/ActionButton'
 import AnchorLink from 'react-anchor-link-smooth-scroll';
 import { useState } from 'react';
+import { motion } from 'framer-motion';
 
 
 type Props = {
@@ -18,12 +19,24 @@ function HomeSection({ setSelectedPage }: Props) {
     <section id='home' className='gap-16 bg-[#F8F4EB] py-10 md:h-full md:pb-0'>
         
         {/* ---- IMAGE & MAIN HEADER ---- */}
-        <div className='md:flex justify-center items-center mx-auto w-5/6 md:h-5/6'>
+        <motion.div  
+        className='md:flex justify-center items-center mx-auto w-5/6 md:h-5/6'
+        onViewportEnter={()=> setSelectedPage(SelectedPage.Home)}>
 
         {/* ---- MAIN HEADER ---- */}
         <div className='z-10 mt-32 md:basis-3/5'>
             {/* --- HEADING ---- */}
-            <div className='md:-mt-20'>
+            <motion.div 
+            className='md:-mt-20'
+            initial="hidden"
+            whileInView="visible"
+            viewport={{once:true, amount: 1}}
+            transition={{duration: 1}}
+            variants={{
+                hidden:{opacity:0 , x:-50},
+                visible:{opacity:1, x:0 }
+            }}
+            >
                 <div className='relative'>
                     <div className='before:absolute before:-top-20 before:-left-20 before:z-[-1] md:before:content-[url(/images/EvolveText.png)]'>
                         <img src="/images/HomePageText.png" alt="HomePag text" />
@@ -36,10 +49,19 @@ function HomeSection({ setSelectedPage }: Props) {
                     and achieve your goals with us. Join now and 
                     take the first step towards a better you.
                 </p>       
-            </div>
+            </motion.div>
 
             {/* ---- ACTION BUTTON ---- */}
-            <div className='mt-9 flex items-center gap-9 md:justify-start '>
+            <motion.div className='mt-9 flex items-center gap-9 md:justify-start '
+            initial="hidden"
+            whileInView="visible"
+            viewport={{once:true, amount: 1}}
+            transition={{delay:0.3 , duration: 1}}
+            variants={{
+                hidden:{opacity:0 , x:-50},
+                visible:{opacity:1, x:0}
+            }}
+            >
                 <ActionButton setSelectedPage={setSelectedPage}>
                     Join Now
                 </ActionButton>
@@ -54,7 +76,7 @@ function HomeSection({ setSelectedPage }: Props) {
                       Learn More  
                     </h2>
                 </AnchorLink>
-            </div>
+            </motion.div>
 
         </div>
 
@@ -62,7 +84,7 @@ function HomeSection({ setSelectedPage }: Props) {
         <div className='flex basics-3/5 justify-center md:z-10 md:ml-50 md:mt-20 md:justify-items-end'>
             <img src="/images/HomePageGraphic.png" alt="Home page Graphic" />
         </div>
-        </div>
+        </motion.div>
 
         {/* ---- SPONSORS ---- */}
         {isAboveMediumScreen && (

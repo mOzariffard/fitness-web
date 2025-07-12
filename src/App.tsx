@@ -1,10 +1,12 @@
 import Navbar from "@/components/Navbar"
 import { useEffect, useState } from "react"
 import { SelectedPage } from "@/shared/types"
+import HomeSection from "@/components/HomeSection";
 
 
 const App = () => {
   const[selectedPage, setSelectedPage]=useState<SelectedPage>(SelectedPage.Home);
+  
   const [isTopOfPage, setTopOfPage]=useState<boolean>(true);
 
   useEffect(()=>{
@@ -23,12 +25,14 @@ const App = () => {
 
 
   return (
-    <div className='app bg-[#F8F4EB]'>
+    <div className='bg-[#F8F4EB] app'>
       <Navbar 
       isTopOfPage={isTopOfPage} 
       selectedPage={selectedPage}
       setSelectedPage={setSelectedPage}
       />
+
+      <HomeSection setSelectedPage={setSelectedPage} />
     </div>
   )
 }

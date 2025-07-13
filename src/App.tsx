@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar"
 import { useEffect, useState } from "react"
 import { SelectedPage } from "@/shared/types"
 import HomeSection from "@/components/HomeSection";
+import BenefitSection from "./components/BenefitSection";
 
 
 const App = () => {
@@ -33,6 +34,7 @@ const App = () => {
       />
 
       <HomeSection setSelectedPage={setSelectedPage} />
+      <BenefitSection setSelectedPage={setSelectedPage} />
     </div>
   )
 }

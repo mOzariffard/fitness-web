@@ -21,7 +21,8 @@ function HomeSection({ setSelectedPage }: Props) {
         {/* ---- IMAGE & MAIN HEADER ---- */}
         <motion.div  
         className='md:flex justify-center items-center mx-auto w-5/6 md:h-5/6'
-        onViewportEnter={()=> setSelectedPage(SelectedPage.Home)}>
+        onViewportEnter={()=> setSelectedPage(SelectedPage.Home)}
+        >
 
         {/* ---- MAIN HEADER ---- */}
         <div className='z-10 mt-32 md:basis-3/5'>
@@ -30,7 +31,7 @@ function HomeSection({ setSelectedPage }: Props) {
             className='md:-mt-20'
             initial="hidden"
             whileInView="visible"
-            viewport={{once:true, amount: 1}}
+            viewport={{once:true, amount: 0.5}}
             transition={{duration: 1}}
             variants={{
                 hidden:{opacity:0 , x:-50},
@@ -55,7 +56,7 @@ function HomeSection({ setSelectedPage }: Props) {
             <motion.div className='mt-9 flex items-center gap-9 md:justify-start '
             initial="hidden"
             whileInView="visible"
-            viewport={{once:true, amount: 1}}
+            viewport={{once:true, amount: 0.5}}
             transition={{delay:0.3 , duration: 1}}
             variants={{
                 hidden:{opacity:0 , x:-50},
@@ -90,7 +91,7 @@ function HomeSection({ setSelectedPage }: Props) {
         {isAboveMediumScreen && (
             <div className='h-[150px] w-full bg-primary-100 py-10'>
                 <div className='mx-auto w-5/6'>
-                    <div className='flex w-3/5 justify-between items-center gap-6'>
+                    <div className='flex justify-between items-center gap-6'>
                         <img src="/images/SponsorRedBull.png" alt="Red Bull"/>
                         <img src="/images/SponsorForbes.png" alt="Forbes"/>
                         <img src="/images/SponsorFortune.png" alt="Fortune"/>

@@ -25,32 +25,36 @@ const benefits: Array<BenefitType>=[
 ]
 const CardBenefit = () => {
   return (
-    <div className='mt-20 w-full h-full md:flex md:justify-between items-center md:gap-8 md:mt-10'>
+    <div className='w-auto  md:full grid grid-cols-1 grid-rows-1 justify-between items-center md:flex  gap-8 mb-10'>
         {benefits.map((benefit,index)=>(
-    <div key={index} className="group relative overflow-hidden h-72 w-3/4 bg-[#FFA6A3] rounded-xl">
-      <div className=" absolute flex justify-center items-center w-3/4 h-64 bg-gray-50 z-10 top-4 left-4 opacity-50 rounded-2xl blur duration-300 group-hover:flex  group-hover:flex-row group-hover:justify-center group-hover:items-center  group-hover:blur-none [transform:rotate3d(1_,-1,_1,_30deg)] duration-500 group-hover:[transform:rotate3d(1_,-1,_1,_0deg)]" />
-      <div className=" absolute w-auto h-auto z-10 top-4 left-4 p-3 rounded-2xl  grid grid-cols-1 justify-center items-center gap-4 [transform:rotate3d(1_,-1,_1,_30deg)] duration-500 group-hover:[transform:rotate3d(1_,-1,_1,_0deg)]">
-        {/* ---- CARD CONTENT ---- */}
-        <div className='grid grid-rows-1 gap-3 items-center justify-center'>
-        {/* ---- ICON ---- */}
+    <div key={index} className="group w-xs items-center relative overflow-hidden h-72 md:w-md bg-[#FFA6A3] rounded-xl">
+      <div className="absolute w-xs md:w-sm h-65 md:bg-gray-50 z-10 top-4 left-4 opacity-50 rounded-2xl blur duration-300  hover:grid  hover:items-center  group-hover:blur-none [transform:rotate3d(1_,-1,_1,_30deg)] duration-500 group-hover:[transform:rotate3d(1_,-1,_1,_0deg)]" />
+      {/* ---- SHADOW OF THE BOX ---- */}
+      <div className=" absolute w-xs flex justify-center items-center  md:w-sm h-auto z-10 top-5 left-5 py-2 rounded-2xl md:[transform:rotate3d(1_,-1,_1,_30deg)] group-hover:duration-500 group-hover:[transform:rotate3d(1_,-1,_1,_0deg)]">
+          {/* ---- CARD CONTENT ---- */}
+          <div className=' w-3xs grid grid-rows-1 gap-3 items-center justify-center'>
+          {/* ---- ICON ---- */}
+        
         <div className='flex flex-row justify-center items-center gap-2'>
+
         <div className='rounded-full w-10 h-auto bg-[#FF6B66] p-2  items-center text-center'>
             {benefit.icon}
         </div>
         </div>
-        {/* ----TILLE AND DESCRIPTION ---- */}
-        <div className='flex flex-col items-center justify-center gap-2'>
-        <p className=' text-sm font-bold'>
+          {/* ----TILLE AND DESCRIPTION ---- */}
+        <div className='flex flex-col items-center justify-center gap-1'>
+        <p className=' text-sm font-semibold '>
         <span className="text-[#5E0000] ">{benefit.title}</span>
         </p>
-        <p className="text-gray-800 font-bold text-sm">
+        <p className="w-60 md:w-90 text-gray-800 py-5 font-bold text-sm">
          {benefit.description}
         </p>
         </div>
-        {/* ---- BUTTON ---- */}
-        <div className='flex flex-row justify-center items-center gap-2 mt-4'>
 
-        <button className="bg-gray-50 px-3 py-2 rounded-xl h-auto w-fit text-center hover:bg-gray-50 duration-300">
+        {/* ---- BUTTON ---- */}
+        <div className='flex flex-row justify-center items-center gap-2 mb-2'>
+
+        <button className="bg-gray-50 px-3 py-1 mb-7  rounded-xl h-auto w-fit text-center hover:bg-gray-50 duration-300">
           See more
         </button>
 

@@ -3,6 +3,7 @@ import { useEffect, useState } from "react"
 import { SelectedPage } from "@/shared/types"
 import HomeSection from "@/components/HomeSection";
 import BenefitsSection from "@/components/BenefitsSection";
+import OurClassesSection from "@/components/OurClassesSection";
 
 
 const App = () => {
@@ -35,6 +36,7 @@ const App = () => {
 
       <HomeSection setSelectedPage={setSelectedPage} />
       <BenefitsSection setSelectedPage={setSelectedPage} />
+      <OurClassesSection setSelectedPage={setSelectedPage} />
     </div>
   )
 }

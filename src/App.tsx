@@ -4,6 +4,7 @@ import { SelectedPage } from "@/shared/types"
 import HomeSection from "@/components/HomeSection";
 import BenefitsSection from "@/components/BenefitsSection";
 import OurClassesSection from "@/components/OurClassesSection";
+import ContactSection from "@/components/ContactSection";
 
 
 const App = () => {
@@ -37,6 +38,7 @@ const App = () => {
       <HomeSection setSelectedPage={setSelectedPage} />
       <BenefitsSection setSelectedPage={setSelectedPage} />
       <OurClassesSection setSelectedPage={setSelectedPage} />
+      <ContactSection setSelectedPage={setSelectedPage} />
     </div>
   )
 }

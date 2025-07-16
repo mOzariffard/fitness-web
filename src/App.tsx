@@ -5,6 +5,7 @@ import HomeSection from "@/components/HomeSection";
 import BenefitsSection from "@/components/BenefitsSection";
 import OurClassesSection from "@/components/OurClassesSection";
 import ContactSection from "@/components/ContactSection";
+import Footer from "./components/Footer";
 
 
 const App = () => {
@@ -39,6 +40,7 @@ const App = () => {
       <BenefitsSection setSelectedPage={setSelectedPage} />
       <OurClassesSection setSelectedPage={setSelectedPage} />
       <ContactSection setSelectedPage={setSelectedPage} />
+      <Footer/>
     </div>
   )
 }

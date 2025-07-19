@@ -1,6 +1,5 @@
 {
   "name": "fitness-web",
-  "homepage": "https://github.com/mOzariffard/fitness-web.git",
   "private": true,
   "version": "0.0.0",
   "type": "module",

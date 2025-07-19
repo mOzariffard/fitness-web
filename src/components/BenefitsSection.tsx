@@ -49,7 +49,7 @@ const BenefitsSection = ({setSelectedPage}: Props) => {
          <div className='mt-16 md:justify-between md:items-center md:gap-20 md:flex md:mt-20'>
           {/* ---- GRAPHIC ---- */}
           <motion.img  
-          src="/images/BenefitsPageGraphic.png" alt="Benefit-Graphic" className='mx-auto'
+          src={`${import.meta.env.BASE_URL}/images/BenefitsPageGraphic.png`} alt="Benefit-Graphic" className='mx-auto'
           initial="hidden"
           whileInView="visible"
           viewport={{once:true, amount: 0.5}}
@@ -65,7 +65,7 @@ const BenefitsSection = ({setSelectedPage}: Props) => {
           <div>
             {/* TITLE */}
             <div className='relative'>
-              <div className='before:absolute before:-top-20 before:-left-20 before:z-[1] before:content-[url("/images/AbstractWaves.png")]'>
+              <div className='before:absolute before:-top-20 before:-left-20 before:z-[1] before:content-[url(`${import.meta.env.BASE_URL}/images/AbstractWaves.png`)]'>
               <div>
                 <Htext >
                   MILLIONS OF HAPPY MEMBERS GETTING{" "} <span className='text-[#FFA6A3]' >FIT</span> .
@@ -95,7 +95,7 @@ const BenefitsSection = ({setSelectedPage}: Props) => {
 
             {/* ----BUTTON ---- */}
             <div className='relative mt-16'>
-              <div className='before:absolute before:-bottom-20 before:right-40 before:z-[1] before:content-[url("images/Sparkles.png")]'>
+              <div className='before:absolute before:-bottom-20 before:right-40 before:z-[1] before:content-[url(`${import.meta.env.BASE_URL}images/Sparkles.png`)]'>
               <ActionButton setSelectedPage={setSelectedPage}> 
                 Join Now
               </ActionButton>

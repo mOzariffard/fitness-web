@@ -8,34 +8,34 @@ const classes : Array<ClassType>=[
     {
         name: "Weight Training Classes",
         description: 'weight training classes are designed to help you build strength, increase muscle mass, and improve overall fitness. Our expert trainers will guide you through effective workouts tailored to your goals.',
-        image: "/images/image1.png",
+        image: `${import.meta.env.BASE_URL}/images/image1.png`,
     },
     
     {
         name: "Yoga Classes",
         description: 'yoga classes offer a holistic approach to fitness, combining physical postures, breathing exercises, and meditation to enhance flexibility, strength, and mental well-being. Join us to find balance and tranquility.',
-        image: "/images/image2.png",
+        image: `${import.meta.env.BASE_URL}/images/image2.png`,
     },
     
     {
         name: "Ab Core Classes",
         description: 'Strengthen your core and improve stability with our focused Ab training sessions, perfect for all fitness levels.',
-        image: "/images/image3.png",
+        image: `${import.meta.env.BASE_URL}/images/image3.png`,
     },
     {
         name: "Adventure Classes",
         description: 'Experience the thrill of adventure with our outdoor classes, designed to challenge and inspire.',
-        image:"/images/image4.png",
+        image:`${import.meta.env.BASE_URL}/images/image4.png`,
     },
     {
         name: "Fitness Classes",
         description: 'Join our dynamic fitness classes to boost your energy, improve endurance, and achieve your health goals.',
-        image:"/images/image5.png",
+        image:`${import.meta.env.BASE_URL}/images/image5.png`,
     },
     {
         name: "Training Classes",
         description: 'Get personalized training in our specialized classes, tailored to help you reach your fitness aspirations.',
-        image:"/images/image6.png",
+        image:`${import.meta.env.BASE_URL}/images/image6.png`,
     }
 ];
 type Props = {

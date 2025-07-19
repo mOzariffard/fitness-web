@@ -139,8 +139,8 @@ const ContactSection = ({setSelectedPage}: Props) => {
                    visible:{opacity:1 , y:0},
                 }}
                 >
-                    <div className='md:before:content-[url("/images/EvolveText.png")] w-full  before:absolute  before:-bottom-20 before:-right-10 before:z-[-1]'>
-                        <img src="images/ContactUsPageGraphic.png" alt="Contact Us " className='w-full'/>
+                    <div className='md:before:content-[url(`${import.meta.env.BASE_URL}/images/EvolveText.png`)] w-full  before:absolute  before:-bottom-20 before:-right-10 before:z-[-1]'>
+                        <img src={`${import.meta.env.BASE_URL}/images/ContactUsPageGraphic.png`} alt="Contact Us " className='w-full'/>
                     </div>
                 </motion.div>
             </div>

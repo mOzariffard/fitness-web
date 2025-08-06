@@ -39,8 +39,8 @@ function HomeSection({ setSelectedPage }: Props) {
             }}
             >
                 <div className='relative'>
-                    <div className='before:absolute before:-top-20 before:-left-20 before:z-[-1] md:before:content-[url(`${import.meta.env.BASE_URL}/images/EvolveText.png`)]'>
-                        <img src={`${import.meta.env.BASE_URL}/images/HomePageText.png`} alt="HomePag text" />
+                    <div className='before:absolute before:-top-20 before:-left-20 before:z-[-1] md:before:content-[url(/images/EvolveText.png)]'>
+                        <img src="/images/HomePageText.png" alt="HomePag text" />
                     </div>
                 </div>
 
@@ -83,7 +83,7 @@ function HomeSection({ setSelectedPage }: Props) {
 
         {/* ---- IMAGE ---- */}
         <div className='flex basics-3/5 justify-center md:z-10 md:ml-50 md:mt-20 md:justify-items-end'>
-            <img src={`${import.meta.env.BASE_URL}/images/HomePageGraphic.png`} alt="Home page Graphic" />
+            <img src={`${window.location.origin}/images/HomePageGraphic.png`} alt="Home page Graphic" />
         </div>
         </motion.div>
 
@@ -92,9 +92,9 @@ function HomeSection({ setSelectedPage }: Props) {
             <div className='h-[150px] w-full bg-primary-100 py-10'>
                 <div className='mx-auto w-5/6'>
                     <div className='flex justify-between items-center gap-6'>
-                        <img src={`${import.meta.env.BASE_URL}/images/SponsorRedBull.png`} alt="Red Bull"/>
-                        <img src={`${import.meta.env.BASE_URL}/images/SponsorForbes.png`} alt="Forbes"/>
-                        <img src={`${import.meta.env.BASE_URL}/images/SponsorFortune.png`} alt="Fortune"/>
+                        <img src={`${window.location.origin}/images/SponsorRedBull.png`} alt="Red Bull"/>
+                        <img src={`${window.location.origin}/images/SponsorForbes.png`} alt="Forbes"/>
+                        <img src={`${window.location.origin}/images/SponsorFortune.png`} alt="Fortune"/>
                     </div>
                 </div>
             </div>

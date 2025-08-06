@@ -26,7 +26,7 @@ const Navbar = ({isTopOfPage ,selectedPage , setSelectedPage}: Props) => {
     <div className="flex items-center justify-between mx-auto w-5/6 max-w-7xl">
       {/* --- LEFT SIDE --- */}
       <div className="flex items-center gap-16">
-        <img src={`${import.meta.env.BASE_URL}/images/Logo.png`} alt="Logo" />
+        <img src="/images/Logo.png" alt="Logo" />
       </div>
       {/* --- RIGHT SIDE --- */}
        {isAboveMediumScreen ? ( <div className="flex items-center">
@@ -81,7 +81,7 @@ const Navbar = ({isTopOfPage ,selectedPage , setSelectedPage}: Props) => {
           {/* ---- CLOSE ICON ---- */}
           <div className="flex justify-between p-12">
             <div className="flex items-end justify-baseline ">
-              <img src="/images/Logo.png" alt="Logo" />
+              <img src={`${window.location.origin}/images/Logo.png`} alt="Logo" />
             </div>
             <button onClick={()=> setIsMenuToggled(!isMenuToggled)}>
               <XMarkIcon className="h-7 w-7 text-gray-400" />
